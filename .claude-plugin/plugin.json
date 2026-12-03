@@ -1,0 +1,6 @@
+{
+  "name": "calm-theme",
+  "version": "0.1.0",
+  "description": "Calm slate theme with a status line showing working directory, git branch, model and usage limits",
+  "types": "./types/index.d.ts"
+}

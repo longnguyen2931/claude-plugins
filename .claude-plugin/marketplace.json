@@ -1,0 +1,5 @@
+{
+  "name": "calm-mods",
+  "owner": { "name": "longnguyen2931" },
+  "plugins": [{ "name": "calm-theme", "source": "./" }]
+}
